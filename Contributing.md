@@ -37,7 +37,7 @@ No matter your experience level, you're welcome here.
 ### 1. 📚 Read This First
 - [README.md](README) – Get the overview
 - [ROADMAP.md](ROADMAP) – See what’s planned
-- [CODE_OF_CONDUCT.md](Code-of-Conduct) – Be kind, respectful, and inclusive
+- [Code-of-Conduct.md](Code-of-Conduct) – Be kind, respectful, and inclusive
 
 ### 2. 💬 Join the Discussion
 - Use the [Discussions tab](https://github.com/open-nexus-os/open-nexus-os/discussions)
