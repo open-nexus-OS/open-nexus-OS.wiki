@@ -34,21 +34,21 @@ We are currently working on:
 
 We are looking for contributors! Whether you're a systems programmer, UI/UX designer, documentation writer, or curious learner – we’d love to work with you.
 
-→ [Check out our Contributing Guide](./CONTRIBUTING.md)  
+→ [Check out our Contributing Guide](CONTRIBUTING.md)  
 → [Join the discussion](https://github.com/orgs/open-nexus-OS/discussions)
 
 ---
 
 ## 📅 Roadmap
 
-See [ROADMAP.md](./ROADMAP.md) for planned features, milestones, and priorities.
+See [ROADMAP.md](ROADMAP.md) for planned features, milestones, and priorities.
 
 ---
 
 ## 📄 License
 
 Apache 2.0 – fully permissive and business-friendly.  
-See [LICENSE](./LICENSE) for details.
+See [LICENSE](LICENSE) for details.
 
 ---
 
