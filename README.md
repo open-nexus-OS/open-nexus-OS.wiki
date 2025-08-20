@@ -54,7 +54,7 @@ See [LICENSE](LICENSE) for details.
 
 ## 🌍 Website
 
-Coming soon: [https://open-nexus-os.io](https://open-nexus-os.io)
+Now online: [https://open-nexus-os.io](https://open-nexus-os.io)
 
 ---
 
