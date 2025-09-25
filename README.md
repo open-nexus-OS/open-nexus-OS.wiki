@@ -1,61 +1,71 @@
-# Open Nexus OS
+# Open Nexus OS  
 
-**Open Nexus OS** is an open-source, privacy-first mobile operating system – written in Rust, built on a microkernel architecture (Redox), and designed for RISC-V devices like the PineTab V.
+Most of the time, technology evolves in small steps.  
+But every once in a while, there’s a chance to start fresh.  
 
-We aim to create a modern, modular, and user-respecting alternative to Android – combining cutting-edge technology with ethical principles and strong community values.
+**Open Nexus OS** is that chance.  
+An operating system that refuses to accept artificial boundaries:  
+- Phone vs. desktop  
+- Cloud vs. local  
+- Closed vs. open  
 
----
-
-## 🚀 Project Goals
-
-- ✅ Microkernel architecture (based on Redox OS)
-- ✅ Full Rust codebase (secure and modern)
-- ✅ Modular UI based on COSMIC (mobile-first fork)
-- ✅ App framework inspired by QML/SwiftUI
-- ✅ Android compatibility (planned)
-- ✅ RISC-V hardware as reference target
-- ✅ Open governance & community development
+We believe computing should adapt to people, not force people into ecosystems.  
+One OS. Many devices. Across an open ecosystem.  
 
 ---
 
-## 🛠️ Project Status
+## Why Open Nexus OS?  
 
-**Early planning & design phase**  
-We are currently working on:
+- **Redox microkernel in Rust** – a secure, memory-safe foundation  
+- **Adaptive interface** – from mobile to desktop in a single design  
+- **Modular architecture** – every service can evolve independently  
+- **Open hardware first** – RISC-V as the path to technological freedom  
+- **Enterprise-ready** – built to scale, secure by design  
 
-- Architecture and system design
-- UX/UI concepts
-- Toolchain & CI setup
-- Community building & contributor onboarding
-
----
-
-## 👥 Join the Mission
-
-We are looking for contributors! Whether you're a systems programmer, UI/UX designer, documentation writer, or curious learner – we’d love to work with you.
-
-→ [Check out our Contributing Guide](Contributing)  
-→ [Join the discussion](https://github.com/orgs/open-nexus-OS/discussions)
+This is not just another Linux distribution.  
+It’s a ground-up rethinking of what an operating system should be.  
 
 ---
 
-## 📅 Roadmap
+## Current Status  
 
-See [ROADMAP.md](ROADMAP.md) for planned features, milestones, and priorities.
+We are in the **proof-of-concept phase**.  
+So far we’ve built:  
 
----
+- A modern login and launcher  
+- A new action bar for notifications  
+- A control center that switches between light/dark and mobile/desktop modes  
+- A complete SVG icon system (because in 2025, apps shouldn’t ship 10 PNG sizes)  
+- Acrylic backgrounds optimized for performance  
+- A reworked event system, theming engine, and persistent configuration  
 
-## 📄 License
-
-Apache 2.0 – fully permissive and business-friendly.  
-See [LICENSE](LICENSE) for details.
-
----
-
-## 🌍 Website
-
-Now online: [https://open-nexus-os.io](https://open-nexus-os.io)
+Every piece is a step toward showing what’s possible.  
 
 ---
 
-> *Breaking Ecosystem Barriers. Let’s build it together.*
+## Get Involved  
+
+This project isn’t built by one company behind closed doors.  
+It’s open from day one — for developers, designers, and anyone who believes software should serve people, not lock them in.  
+
+- [Contribution Guide](Contributing)  
+- [Discussions](https://github.com/orgs/open-nexus-OS/discussions)  
+- [Discord Community](https://discord.gg/3sTZvH4PEq)  
+- Or email directly: **jenning@open-nexus-os.io**  
+
+---
+
+## License  
+
+Open Nexus OS is released under **Apache 2.0**.  
+Open for everyone – users, startups, enterprises – without ideological barriers.  
+
+---
+
+## Website  
+
+👉 [https://open-nexus-os.io](https://open-nexus-os.io)  
+
+---
+
+> *“The people who are crazy enough to think they can change the world are the ones who do.”*  
