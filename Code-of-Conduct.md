@@ -1,43 +1,41 @@
 # Code of Conduct
 
-## 🌈 Our Pledge
+## Our Commitment
 
-We as members, contributors, and leaders pledge to make participation in the Open Nexus OS project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+The Open Nexus OS community is built on openness, respect, and collaboration.  
+We want everyone — regardless of background, experience, or identity — to feel welcome and safe when contributing.  
 
-We commit to acting and interacting in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
-
----
-
-## 🤝 Our Standards
-
-Examples of behavior that contributes to a positive environment include:
-
-- Demonstrating empathy and kindness
-- Being respectful of differing viewpoints and experiences
-- Giving and gracefully accepting constructive feedback
-- Accepting responsibility and apologizing for mistakes
-- Focusing on what is best for the community
-
-Examples of unacceptable behavior include:
-
-- Harassment or discrimination of any kind
-- Trolling, insulting or derogatory comments
-- Personal or political attacks
-- Publishing others’ private information without permission
-- Other conduct which could reasonably be considered inappropriate
+Participation in this project means committing to an environment that is free of harassment or discrimination, where constructive discussion is encouraged, and where mistakes are treated as opportunities to learn.  
 
 ---
 
-## 🚨 Enforcement
+## Standards of Behavior
 
-Violations of this Code of Conduct may be reported by contacting the maintainers at `conduct@open-nexus-os.io` (to be set up). All reports will be reviewed and investigated promptly and fairly.
+Examples of positive behavior include:  
+- Treating others with respect and empathy  
+- Welcoming differing viewpoints and experiences  
+- Offering constructive feedback  
+- Taking responsibility and apologizing when necessary  
+- Prioritizing the health of the community over personal disputes  
 
-Maintainers have the right and responsibility to remove or reject comments, commits, code, and other contributions that are not aligned with this Code of Conduct.
+Unacceptable behavior includes:  
+- Harassment, discrimination, or personal attacks  
+- Derogatory comments, trolling, or insults  
+- Sharing private information without consent  
+- Any conduct that would make someone feel unsafe or excluded  
 
 ---
 
-## 📝 Attribution
+## Enforcement
 
-This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 2.1, available at [https://www.contributor-covenant.org/version/2/1/code_of_conduct.html](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html)
+Violations can be reported by contacting the maintainers at:  
+📧 **[jenning@open-nexus-os.io](mailto:jenning@open-nexus-os.io)** (to be set up).  
 
-[homepage]: https://www.contributor-covenant.org
+All reports will be reviewed quickly, fairly, and confidentially.  
+Maintainers may take action including warnings, content removal, or exclusion from the project if necessary.  
+
+---
+
+## Attribution
+
+This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html), version 2.1.
