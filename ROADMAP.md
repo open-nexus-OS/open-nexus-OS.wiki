@@ -1,47 +1,59 @@
-# Open Nexus OS – Roadmap
+# Open Nexus OS – Roadmap  
 
-This roadmap outlines the current development plan and long-term vision of Open Nexus OS.
-
----
-
-## 📌 Current Phase: Design & Prototyping (Q2–Q3 2025)
-
-- [ ] Define microkernel architecture (based on Redox)
-- [ ] Design initial mobile UI (Orbital-based fork)
-- [ ] Set up development environment (CI/CD, build tooling)
-- [ ] Write documentation for contributors
-- [ ] Attract early community contributors (devs & designers)
+This roadmap outlines the path from the first proof-of-concept to a full ecosystem.  
+It is not just a checklist — it is a story of building an OS step by step, together.  
 
 ---
 
-## 🧱 Phase 1: Minimal Viable System (Q4 2025)
+## ✅ Foundation Phase: Proof of Concept (2025)  
 
-- [ ] Bootable system on PineTab V
-- [ ] Kernel modules for RISC-V devices
-- [ ] Minimal UI (launcher, settings, file browser)
-- [ ] Simple package manager and update system
-- [ ] Basic hardware support (touch, WiFi, display, input)
+- [x] Repository structure with modular recipes and build scripts  
+- [x] Initial setup, build, and run tooling (`make initial-setup`, `make build`, `make run`)  
+- [x] Window manager and login screen  
+- [x] Launcher with modern design  
+- [x] Action bar for notifications and status  
+- [x] Control center with dark/light mode and desktop/mobile switch  
+- [x] Complete SVG-based icon system  
+- [x] Acrylic-style UI effects (CPU-friendly)  
+- [x] Event system refactor for performance and type safety  
+- [x] Persistent configuration (settings survive reboots)  
 
----
-
-## 📲 Phase 2: App Framework & Core Features (2026)
-
-- [ ] SwiftUI-/QML-like app framework in Rust
-- [ ] Secure sandboxing for apps
-- [ ] Basic app store integration
-- [ ] Android compatibility layer (early prototype)
-- [ ] Mobile-specific UX refinements
+**Result:** approaching the first **proof-of-concept milestone**.  
 
 ---
 
-## 🌐 Phase 3: Ecosystem & Scaling (2026–2027)
+## 🔨 Phase 1: Minimal Viable System (Q4 2025 – 2026)  
 
-- [ ] SDKs for app development
-- [ ] Community-curated app store
-- [ ] Accessibility and localization
-- [ ] Desktop/tablet variants
-- [ ] Governance model + foundation setup
+- [ ] Bootable demo system (x86 first, RISC-V later)  
+- [ ] Core services: settings, background, notifications  
+- [ ] Basic package/update mechanism  
+- [ ] Hardware support: touch, display, input (extended drivers)  
+- [ ] Documentation and developer onboarding  
 
 ---
 
-> This roadmap is subject to community input and will evolve as the project grows.
+## 📲 Phase 2: App Framework & Developer Tools (2026)  
+
+- [ ] Declarative UI framework (`nexus-ui`) inspired by SwiftUI/QML  
+- [ ] Nexus Studio IDE (visual + DSL)  
+- [ ] Secure sandboxing for apps  
+- [ ] Core SDKs and APIs for developers  
+- [ ] Early app distribution concept (no lock-in, community-driven)  
+
+---
+
+## 🌐 Phase 3: Ecosystem & Expansion (2026–2027)  
+
+- [ ] Community-driven governance and contribution model  
+- [ ] Accessibility and internationalization  
+- [ ] Desktop, tablet, and mobile variants unified in one UI  
+- [ ] Extended hardware support (RISC-V platforms, ARM)  
+- [ ] Enterprise-ready features (compliance, device management)  
+
+---
+
+## 🚀 Beyond  
+
+Open Nexus OS is more than an operating system.  
+It is a long-term project to prove that **open, adaptive computing** can replace today’s silos.  
+The roadmap will continue to evolve with every contributor and every idea.  
