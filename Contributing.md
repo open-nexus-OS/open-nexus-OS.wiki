@@ -1,45 +1,52 @@
 # Contributing to Open Nexus OS
 
-🎉 Thanks for your interest in contributing to **Open Nexus OS** – a privacy-focused, modular mobile operating system built in Rust on Redox and COSMIC foundations.
+Thank you for your interest in contributing to **Open Nexus OS**.  
+We are building a new kind of operating system: modular, privacy-focused, and designed for the future of computing.  
 
-We’re currently in the **early design and planning phase**, so your ideas, code, design input, and feedback are especially welcome!
-
----
-
-## 🔍 What We're Building
-
-Open Nexus OS is a new open-source operating system designed for mobile and embedded devices. We focus on:
-
-- A microkernel architecture (based on Redox OS)
-- Rust as the core systems language
-- A modular, privacy-first app ecosystem
-- A fork of the COSMIC desktop environment for mobile UI
-- Target: RISC-V platforms (e.g., PineTab V)
+The project is still in its early design and implementation phase. That means every contribution — from code to design to feedback — helps shape the foundation of what comes next.
 
 ---
 
-## 🙋 Who Can Contribute?
+## What We’re Building
 
-We’re looking for contributors of all kinds:
+Open Nexus OS is an open-source operating system with a clear vision:  
 
-- 🦀 **Rust developers** (low-level, drivers, kernel, system tooling)
-- 🖥️ **UI/UX designers** (mobile-first workflows, accessibility, visual design)
-- 🧪 **Testers & QA** (help us test on real devices)
-- 🛠️ **Tooling/CI/CD specialists**
-- 🧑‍🎓 **Beginners** – we provide mentoring & good first issues!
+- **Microkernel architecture** based on Redox OS  
+- **Rust** as the systems programming language  
+- **Modular design** for UI, services, and applications  
+- **Adaptive interface** that scales across devices  
+- **Open hardware targets** with a focus on portability and RISC-V  
 
-No matter your experience level, you're welcome here.
+This is more than another OS. It’s a long-term effort to prove that computing can be open, efficient, and free from artificial boundaries.
 
 ---
 
-## 🧭 How to Get Started
+## Who Can Contribute?
 
-### 1. 📚 Read This First
-- [README.md](README) – Get the overview
-- [ROADMAP.md](ROADMAP) – See what’s planned
-- [Code-of-Conduct.md](Code-of-Conduct) – Be kind, respectful, and inclusive
+There are many ways to participate:  
 
-### 2. 💬 Join the Discussion
-- Use the [Discussions tab](https://github.com/open-nexus-os/open-nexus-os/discussions)
-- Introduce yourself in `#introductions`
-- Ask questions or suggest ideas in `#design` or `#architecture`
+- **Systems developers** — kernel, drivers, libraries, build tools  
+- **UI/UX designers** — adaptive interfaces, workflows, accessibility  
+- **Testers and QA** — running builds on real hardware, reporting issues  
+- **Infrastructure contributors** — tooling, CI/CD, documentation  
+- **Newcomers** — if you’re curious and motivated, we’ll help you get started  
+
+Whether you are an experienced systems engineer or exploring your first open-source project, there is a place for you here.
+
+---
+
+## How to Get Started
+
+### 1. Read the Essentials
+- [README.md](README) – Overview of the project  
+- [Roadmap](ROADMAP) – Planned milestones  
+- [Code of Conduct](Code-of-Conduct) – Our standards for collaboration  
+
+### 2. Join the Discussion
+- Use the [Discussions tab](https://github.com/open-nexus-os/open-nexus-os/discussions)  
+- Introduce yourself and share your background  
+- Ask questions, propose ideas, or explore open design topics  
+
+---
+
+Together, we can build something that challenges today’s limits and sets a new standard for open computing.
