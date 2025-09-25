@@ -1,71 +1,63 @@
 # Open Nexus OS  
 
-Most of the time, technology evolves in small steps.  
-But every once in a while, there’s a chance to start fresh.  
+Most operating systems inherit decades of legacy.  
+We chose a different path: to start fresh.  
 
-**Open Nexus OS** is that chance.  
-An operating system that refuses to accept artificial boundaries:  
-- Phone vs. desktop  
-- Cloud vs. local  
-- Closed vs. open  
-
-We believe computing should adapt to people, not force people into ecosystems.  
+**Open Nexus OS** is an open-source operating system built on a Rust-based Redox microkernel, designed to break down ecosystem barriers.  
 One OS. Many devices. Across an open ecosystem.  
 
 ---
 
-## Why Open Nexus OS?  
+## Why It Matters  
 
-- **Redox microkernel in Rust** – a secure, memory-safe foundation  
-- **Adaptive interface** – from mobile to desktop in a single design  
-- **Modular architecture** – every service can evolve independently  
-- **Open hardware first** – RISC-V as the path to technological freedom  
-- **Enterprise-ready** – built to scale, secure by design  
+- **Microkernel in Rust** – security and performance by design  
+- **Adaptive interface** – the same OS across desktop, mobile, and beyond  
+- **Modular architecture** – every service independent, every layer open  
+- **Open hardware first** – with RISC-V as the foundation for sovereignty  
+- **Business-friendly** – Apache 2.0 license, open to everyone  
 
-This is not just another Linux distribution.  
-It’s a ground-up rethinking of what an operating system should be.  
+This is not another Linux distribution.  
+It is a rethink of what an OS can be.  
 
 ---
 
 ## Current Status  
 
-We are in the **proof-of-concept phase**.  
-So far we’ve built:  
+We are approaching our first **proof-of-concept milestone**.  
+So far, we have built:  
 
-- A modern login and launcher  
-- A new action bar for notifications  
-- A control center that switches between light/dark and mobile/desktop modes  
-- A complete SVG icon system (because in 2025, apps shouldn’t ship 10 PNG sizes)  
-- Acrylic backgrounds optimized for performance  
-- A reworked event system, theming engine, and persistent configuration  
+- Login, launcher, and modern action bar  
+- Control center with dark/light and desktop/mobile switch  
+- SVG-based icon and theming system  
+- Acrylic-style UI effects (lightweight and efficient)  
+- A new event system with type safety  
+- Persistent configuration (settings survive reboots)  
 
-Every piece is a step toward showing what’s possible.  
+The foundations are here. The next step is to grow them into a complete system.  
 
 ---
 
 ## Get Involved  
 
-This project isn’t built by one company behind closed doors.  
-It’s open from day one — for developers, designers, and anyone who believes software should serve people, not lock them in.  
+This project is open from day one — for developers, designers, testers, and visionaries.  
 
-- [Contribution Guide](Contributing)  
-- [Discussions](https://github.com/orgs/open-nexus-OS/discussions)  
-- [Discord Community](https://discord.gg/3sTZvH4PEq)  
-- Or email directly: **jenning@open-nexus-os.io**  
+- [Contributing Guide](Contributing)  
+- [Community Discussions](https://github.com/orgs/open-nexus-OS/discussions)  
+- Discord community (see website for invite)  
+- Or write directly: **jenning@open-nexus-os.io**  
 
 ---
 
 ## License  
 
-Open Nexus OS is released under **Apache 2.0**.  
-Open for everyone – users, startups, enterprises – without ideological barriers.  
+Open Nexus OS is released under **Apache 2.0** – open for individuals, startups, and enterprises.  
 
 ---
 
 ## Website  
 
-👉 [https://open-nexus-os.io](https://open-nexus-os.io)  
+[https://open-nexus-os.io](https://open-nexus-os.io)  
 
 ---
 
-> *“The people who are crazy enough to think they can change the world are the ones who do.”*  
+> *The people who are crazy enough to think they can change the world are the ones who do.*  
