@@ -1,41 +1,40 @@
 # Code of Conduct
 
-## Our Commitment
+## Building the Right Culture
 
-The Open Nexus OS community is built on openness, respect, and collaboration.  
-We want everyone — regardless of background, experience, or identity — to feel welcome and safe when contributing.  
+Every revolution in technology is carried not only by code, but by the people behind it.  
+The story of Open Nexus OS isn’t just about microkernels or Rust. It’s about creating a place where brilliant, different, sometimes stubborn minds can come together — and still feel safe, respected, and inspired.  
 
-Participation in this project means committing to an environment that is free of harassment or discrimination, where constructive discussion is encouraged, and where mistakes are treated as opportunities to learn.  
+That is why we hold ourselves to a simple standard: work together with openness, respect, and empathy.  
 
 ---
 
-## Standards of Behavior
+## Our Principles
 
-Examples of positive behavior include:  
-- Treating others with respect and empathy  
-- Welcoming differing viewpoints and experiences  
-- Offering constructive feedback  
-- Taking responsibility and apologizing when necessary  
-- Prioritizing the health of the community over personal disputes  
+**Positive behavior means:**  
+- Welcoming different perspectives  
+- Listening first, debating second  
+- Giving and receiving feedback with grace  
+- Taking responsibility when we fail  
+- Focusing on what moves the mission forward  
 
-Unacceptable behavior includes:  
+**Unacceptable behavior includes:**  
 - Harassment, discrimination, or personal attacks  
-- Derogatory comments, trolling, or insults  
+- Derogatory remarks or trolling  
 - Sharing private information without consent  
-- Any conduct that would make someone feel unsafe or excluded  
+- Any action that undermines trust or collaboration  
 
 ---
 
 ## Enforcement
 
-Violations can be reported by contacting the maintainers at:  
-📧 **[jenning@open-nexus-os.io](mailto:jenning@open-nexus-os.io)** (to be set up).  
+If problems arise, they will be handled quickly, fairly, and confidentially.  
+Contact: **[conduct@open-nexus-os.io](mailto:conduct@open-nexus-os.io)** (to be set up).  
 
-All reports will be reviewed quickly, fairly, and confidentially.  
-Maintainers may take action including warnings, content removal, or exclusion from the project if necessary.  
+Maintainers reserve the right to remove contributions or exclude individuals who act against these values.  
+
+Because the culture we build today will define the community we have tomorrow.  
 
 ---
 
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html), version 2.1.
+*Adapted from the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct.html).*
