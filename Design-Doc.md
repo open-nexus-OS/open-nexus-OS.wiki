@@ -1,128 +1,55 @@
-# Open Nexus OS – Design Document  
+# Project Open Nexus: An Open, Unified OS Ecosystem  
+
+## Why Design Matters  
+
+Every great product begins with a clear design — not just of the interface, but of the very foundation.  
+Open Nexus OS is no exception.  
+
+We are not patching over legacy systems. We are building something new:  
+- Secure at its core  
+- Adaptive across devices  
+- Modular by design  
+- Open to everyone  
 
 ---
 
-## Introduction  
+## Guiding Principles  
 
-Open Nexus OS is more than an operating system.  
-It is a long-term effort to prove that computing can be **open, adaptive, and free from artificial barriers**.  
-
-Where today’s ecosystems force users into silos and developers into redundant work, Open Nexus OS sets a different standard:  
-
-- **Microkernel foundation** (Redox OS in Rust)  
-- **Adaptive UI** that works across device classes  
-- **Modular architecture** where services can evolve independently  
-- **Hardware openness** with a focus on RISC-V and portability  
-
-Our goal is not to replicate what already exists. It is to build the missing layer of trust, simplicity, and interoperability that modern computing needs.  
+1. **Openness** — documented, extensible, business-friendly (Apache 2.0)  
+2. **Privacy** — no telemetry, no lock-in  
+3. **Interoperability** — devices connect seamlessly, without central servers  
+4. **Performance** — lightweight, efficient, memory-safe  
 
 ---
 
-## Principles  
+## Architecture Overview  
 
-1. **Openness**  
-   - Apache 2.0 license: usable by individuals, startups, and enterprises.  
-   - Interfaces are documented, stable, and extensible.  
+- **Kernel**: Redox OS microkernel, written in Rust  
+- **UI Layer**: our own adaptive interface (desktop ↔ mobile)  
+- **Modules**: window manager, launcher, action bar, control center, login  
+- **Libraries**: theming, SVG-based icons, event system, persistent config  
+- **Hardware**: RISC-V first, but portable across architectures  
 
-2. **Privacy**  
-   - No telemetry, no hidden data collection.  
-   - Fine-grained control over what apps and services can access.  
-
-3. **Interoperability**  
-   - Devices form a self-organizing network.  
-   - Workflows adapt across screens and form factors.  
-
-4. **Performance**  
-   - Rust ensures memory safety and efficiency.  
-   - Microkernel keeps the trusted computing base small.  
-   - Modular design means only the necessary components are running.  
+This modular setup ensures independence: our recipes live outside the kernel, so we remain free to evolve without being tied to Redox itself.  
 
 ---
 
-## Technical Foundations  
+## Roadmap Highlights  
 
-### Kernel  
-- Based on **Redox OS** microkernel  
-- Drivers in userspace → isolation and stability  
-- Targeting **x86** for development stability, with **RISC-V** as long-term focus  
-
-### User Interface  
-- Window manager and compositor: `nexus/` (derived from Orbital, now transformed)  
-- Core UI services: login, launcher, action bar, settings daemon  
-- Visual design:  
-  - **SVG-based icons** (no legacy PNG sets)  
-  - **Acrylic backgrounds** for efficiency and aesthetics  
-  - **Adaptive layouts** for desktop ↔ mobile switching  
-
-### Core Services  
-- **Event system** – rewritten for type safety and developer convenience  
-- **Config/state library** – ensures persistent local settings  
-- **Resource management** – foundation for future distributed services  
-- **Theming and assets** – centralized control over icons, colors, and styles  
+- **Proof of Concept**: login, launcher, action bar, control center, icons, event system  
+- **Core Infrastructure**: resource management, services, settings, drivers  
+- **UI Framework**: declarative DSL, Nexus Studio IDE  
+- **Ecosystem**: SDKs, distribution, governance, accessibility, internationalization  
+- **Enterprise & Scaling**: compliance, device management, extended hardware  
 
 ---
 
-## Roadmap  
+## The Goal  
 
-### Phase 1 – Proof of Concept (Current)  
-- Build system: `scripts/` with `make initial-setup`, `make build`, `make run`  
-- Core UI: login screen, launcher, action bar, control center  
-- Local configuration & persistent state machine  
-- Icons and theming library in place  
+Open Nexus OS is not simply an operating system.  
+It is a bet on the idea that computing should be free of silos — a platform where your workflow, your apps, your data flow across devices naturally.  
 
-### Phase 2 – Foundations  
-- Resource manager for system services  
-- Standardization of UI components  
-- Improved event loop with convenience layer  
-- Device abstraction for portability  
+The design reflects that.  
+Simple. Modular. Open.  
 
-### Phase 3 – Adaptive UI Framework  
-- Declarative UI library (`nexus-ui`)  
-- Cross-device layouts  
-- Theming and accessibility integration  
-
-### Phase 4 – Nexus Studio  
-- DSL for app development (SwiftUI/QML-like)  
-- Visual designer and live preview  
-- Graph-based data backend  
-
-### Phase 5 – System Modules  
-- Media, contacts, email, calendar, and files  
-- Unified account system  
-- Update and performance monitoring  
-
-### Phase 6 – Enterprise & Advanced  
-- Security and compliance frameworks  
-- Enterprise device management  
-- Cloud and AI integration  
-
----
-
-## Contribution  
-
-We invite developers, designers, researchers, and partners to join.  
-The design document is not a rigid plan but a living foundation. As the system grows, modules will adapt, and new directions will emerge.  
-
-- Developers: kernel, drivers, UI, frameworks  
-- Designers: adaptive workflows, accessibility, themes  
-- Testers: hardware, emulators, performance  
-- Partners: co-building, enterprise needs, funding  
-
----
-
-## Open Source Strategy  
-
-- **License**: Apache 2.0 – business-friendly, patent-safe  
-- **Governance**: transparent, open to contributors  
-- **Funding**: through partnerships and grants, not donations  
-
----
-
-## Conclusion  
-
-Open Nexus OS is not built to compete in today’s market.  
-It is built to **redefine** it.  
-
-From proof of concept to full ecosystem, the path will take years – but the foundation we lay today decides the computing freedoms of tomorrow.  
-
-**This is not just another OS. This is the beginning of a new ecosystem.**  
+And built not by one company, but by all of us.  
