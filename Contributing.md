@@ -1,52 +1,43 @@
-# Contributing to Open Nexus OS
+# Contributing to Open Nexus OS  
 
-Thank you for your interest in contributing to **Open Nexus OS**.  
-We are building a new kind of operating system: modular, privacy-focused, and designed for the future of computing.  
+## Why Contribute?  
 
-The project is still in its early design and implementation phase. That means every contribution — from code to design to feedback — helps shape the foundation of what comes next.
+Every once in a while, there’s a chance to work on something that isn’t just another feature, another patch, another framework.  
+Open Nexus OS is that chance.  
 
----
-
-## What We’re Building
-
-Open Nexus OS is an open-source operating system with a clear vision:  
-
-- **Microkernel architecture** based on Redox OS  
-- **Rust** as the systems programming language  
-- **Modular design** for UI, services, and applications  
-- **Adaptive interface** that scales across devices  
-- **Open hardware targets** with a focus on portability and RISC-V  
-
-This is more than another OS. It’s a long-term effort to prove that computing can be open, efficient, and free from artificial boundaries.
+This is not about building another Linux distro. It’s about proving that computing can be different: one OS, many devices, built openly from the ground up.  
 
 ---
 
-## Who Can Contribute?
+## Who Can Join?
 
-There are many ways to participate:  
-
-- **Systems developers** — kernel, drivers, libraries, build tools  
-- **UI/UX designers** — adaptive interfaces, workflows, accessibility  
-- **Testers and QA** — running builds on real hardware, reporting issues  
+- **Systems developers** — drivers, kernel, libraries, performance  
+- **UI/UX designers** — adaptive interfaces across desktop and mobile  
+- **Testers** — running builds, finding edge cases, breaking things so we can fix them  
 - **Infrastructure contributors** — tooling, CI/CD, documentation  
-- **Newcomers** — if you’re curious and motivated, we’ll help you get started  
+- **Curious newcomers** — because even the biggest revolutions start with small first steps  
 
-Whether you are an experienced systems engineer or exploring your first open-source project, there is a place for you here.
-
----
-
-## How to Get Started
-
-### 1. Read the Essentials
-- [README.md](README) – Overview of the project  
-- [Roadmap](ROADMAP) – Planned milestones  
-- [Code of Conduct](Code-of-Conduct) – Our standards for collaboration  
-
-### 2. Join the Discussion
-- Use the [Discussions tab](https://github.com/open-nexus-os/open-nexus-os/discussions)  
-- Introduce yourself and share your background  
-- Ask questions, propose ideas, or explore open design topics  
+No matter your experience, if you care about open technology, you can play a role.  
 
 ---
 
-Together, we can build something that challenges today’s limits and sets a new standard for open computing.
+## How to Begin
+
+1. **Read the essentials:**  
+   - [README](README) – project overview  
+   - [Roadmap](ROADMAP) – where we’re headed  
+   - [Code of Conduct](Code_of_Conduct) – how we work together  
+
+2. **Join the conversation:**  
+   - [Discussions](https://github.com/open-nexus-os/open-nexus-os/discussions)  
+   - Discord community (invite on website)  
+   - Or simply reach out: **jenning@open-nexus-os.io**  
+
+3. **Start small:**  
+   - Pick an issue, improve a doc, test a feature.  
+   - Your first contribution doesn’t need to be perfect — it needs to be *yours*.  
+
+---
+
+This isn’t just about writing code. It’s about shaping the kind of OS we always wished existed.  
+And doing it, together.  
