@@ -24,13 +24,11 @@ We are not patching over legacy systems. We are building something new:
 
 ## Architecture Overview  
 
-- **Kernel**: Redox OS microkernel, written in Rust  
+- **Kernel**: neuron OS microkernel, written in Rust  
 - **UI Layer**: our own adaptive interface (desktop ↔ mobile)  
 - **Modules**: window manager, launcher, action bar, control center, login  
 - **Libraries**: theming, SVG-based icons, event system, persistent config  
 - **Hardware**: RISC-V first, but portable across architectures  
-
-This modular setup ensures independence: our recipes live outside the kernel, so we remain free to evolve without being tied to Redox itself.  
 
 ---
 
