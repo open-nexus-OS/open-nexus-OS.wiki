@@ -1,60 +1,75 @@
-# Open Nexus OS – Roadmap  
+# Open Nexus OS – Roadmap
 
 A roadmap is more than a list of features.  
-It is the story of how an idea becomes reality.  
+It is the story of how an idea becomes reality.
 
 ---
 
-## ✅ Foundation Phase: Proof of Concept (2025)  
+## ✅ Foundation Phase: Kernel & Core Services (2024–2025)
 
-- [x] Repository structure with modular recipes and build scripts  
-- [x] Initial setup, build, and run tooling  
-- [x] Window manager and login screen  
-- [x] Launcher with modern design  
-- [x] Action bar for notifications and status  
-- [x] Control center with dark/light mode and desktop/mobile switch  
-- [x] Complete SVG-based icon system  
-- [x] Acrylic-style UI effects (CPU-friendly)  
-- [x] Event system refactor for performance and type safety  
-- [x] Persistent configuration  
+- [x] NEURON microkernel (capability-based, RISC-V only)
+- [x] Kernel IPC and capability transfer model
+- [x] Process-per-service architecture
+- [x] Core services: samgrd, bundlemgrd, execd, policyd, vfsd
+- [x] Host-first testing methodology
+- [x] QEMU RISC-V bring-up with OpenSBI
+- [x] Virtual filesystem and package filesystem
+- [x] Policy engine and capability-based access control
+- [x] Repository structure with modular recipes and build scripts
+- [x] Containerized build environment (Podman)
 
-**Outcome:** the first proof of concept — a system that boots, runs, and proves the vision is real.  
-
----
-
-## 🔨 Phase 1: Minimal Viable System (Q4 2025 – 2026)  
-
-- [ ] Bootable demo (x86 first, RISC-V to follow)  
-- [ ] Core services: settings, background, notifications  
-- [ ] Basic package and update mechanism  
-- [ ] Extended hardware support: touch, display, input  
-- [ ] Documentation and developer onboarding  
+**Outcome:** a working kernel, core services, and a foundation that proves the security model works.
 
 ---
 
-## 📲 Phase 2: Developer Experience (2026)  
+## 🔨 Phase 1: UI Foundation & System Modules (2025–2026)
 
-- [ ] Declarative UI framework (`nexus-ui`)  
-- [ ] Nexus Studio IDE with DSL  
-- [ ] Secure app sandboxing  
-- [ ] Core SDKs and APIs for developers  
-- [ ] Early app distribution concept  
+- [x] Window manager and compositor (windowd)
+- [x] Basic rendering abstraction (CPU backend)
+- [ ] Display and input services (fbdevd, inputd, hidrawd, touchd)
+- [ ] Audio subsystem (audiod, mixer, ringbuffer)
+- [ ] Power management (powerd, batteryd, thermald)
+- [ ] Storage and content services (contentd, grantsd)
+- [ ] Networking (virtionetd, netstackd)
+- [ ] Sensor support (i2cd, spid, sensord)
+- [ ] SystemUI with launcher and control center
+- [ ] Basic package and update mechanism
 
----
-
-## 🌐 Phase 3: Ecosystem & Expansion (2026–2027)  
-
-- [ ] Community-driven governance  
-- [ ] Accessibility and internationalization  
-- [ ] Unified desktop, tablet, and mobile variants  
-- [ ] Extended RISC-V and ARM hardware support  
-- [ ] Enterprise features: compliance and device management  
+**Outcome:** a minimal viable system that runs on RISC-V hardware and provides core user experience.
 
 ---
 
-## 🚀 Beyond  
+## 📲 Phase 2: Developer Experience (2026)
+
+- [ ] Nexus DSL (declarative UI framework)
+- [ ] Nexus Studio IDE integration
+- [ ] Secure app sandboxing (capability manifests)
+- [ ] Core SDKs and APIs for developers
+- [ ] NexusGfx SDK (2D/3D rendering, GPU backends)
+- [ ] Early app distribution concept
+- [ ] Documentation and developer onboarding
+
+**Outcome:** developers can build and deploy apps using modern, Rust-native tools.
+
+---
+
+## 🌐 Phase 3: Ecosystem & Expansion (2026–2027)
+
+- [ ] Community-driven governance
+- [ ] Accessibility and internationalization (i18n/l10n)
+- [ ] Unified desktop, tablet, and mobile variants
+- [ ] Extended RISC-V hardware support
+- [ ] Distributed systems (DSoftBus hardening)
+- [ ] Enterprise features: compliance and device management
+- [ ] ML acceleration and NPU support
+
+**Outcome:** a thriving ecosystem with apps, enterprise adoption, and cross-device capabilities.
+
+---
+
+## 🚀 Beyond
 
 Open Nexus OS is a long-term bet:  
-that computing should be **adaptive, open, and free of silos**.  
+that computing should be **fast, efficient, secure by design, and free of legacy compromises**.
 
-The roadmap will continue to evolve, shaped by contributors and partners who share this vision.  
+The roadmap will continue to evolve, shaped by contributors and partners who share this vision.
