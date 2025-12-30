@@ -21,19 +21,37 @@ It is a rethink of what an OS can be.
 
 ---
 
-## Current Status  
+## Current Status
 
-We are approaching our first **proof-of-concept milestone**.  
-So far, we have built:  
+We have moved beyond the proof-of-concept milestone.  
+The foundation is built and working:
 
-- Login, launcher, and modern action bar  
-- Control center with dark/light and desktop/mobile switch  
-- SVG-based icon and theming system  
-- Acrylic-style UI effects (lightweight and efficient)  
-- A new event system with type safety  
-- Persistent configuration (settings survive reboots)  
+**Kernel & Core Architecture:**
+- NEURON microkernel with capability-based security
+- Kernel IPC and capability transfer model
+- Process-per-service isolation
+- QEMU RISC-V bring-up with OpenSBI
+- Host-first testing methodology
 
-The foundations are here. The next step is to grow them into a complete system.  
+**Core Services:**
+- Service manager (samgrd)
+- Bundle manager (bundlemgrd)
+- Process spawner (execd)
+- Policy engine (policyd)
+- Virtual filesystem (vfsd)
+- Package filesystem (packagefsd)
+
+**UI Foundation:**
+- Window manager and compositor (windowd)
+- Basic rendering abstraction
+- SystemUI with launcher and control center
+
+**Developer Experience:**
+- Containerized build environment
+- Deterministic testing and CI gates
+- Clear project structure and documentation
+
+The foundations are solid. The next step is to expand the system modules and build the developer ecosystem.
 
 ---
 
