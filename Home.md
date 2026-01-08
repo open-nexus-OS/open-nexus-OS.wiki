@@ -29,6 +29,6 @@ One OS. Many devices. Across an open ecosystem.
 
 ## Learn More
 
-- [Download Whitepaper (EN)](https://www.open-nexus-os.io/assets/files/whitepaper_en-bff3b0f8a2a5ae6bcc0078b8604bd276.pdf)  
-- [Download Whitepaper (DE)](https://www.open-nexus-os.io/assets/files/whitepaper_de-10d2b10c5ef19c9859d307d9c1b6fff6.pdf)  
+- [Download Whitepaper (EN)](https://open-nexus.netlify.app/assets/files/whitepaper_en-9db818b94770479d0a5b0fa166683ba7.pdf)  
+- [Download Whitepaper (DE)](https://open-nexus.netlify.app/assets/files/whitepaper_de-2fd8014e4b97bb7fb84570af37a21861.pdf)  
 - [Design Document](Design-Doc)  
