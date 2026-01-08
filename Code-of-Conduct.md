@@ -29,7 +29,7 @@ That is why we hold ourselves to a simple standard: work together with openness,
 ## Enforcement
 
 If problems arise, they will be handled quickly, fairly, and confidentially.  
-Contact: **[conduct@open-nexus-os.io](mailto:conduct@open-nexus-os.io)** (to be set up).  
+Contact: **[conduct@open-nexus-os.io](mailto:jenning@open-nexus-os.io)** (to be set up).  
 
 Maintainers reserve the right to remove contributions or exclude individuals who act against these values.  
 
