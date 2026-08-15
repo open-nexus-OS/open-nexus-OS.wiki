@@ -74,7 +74,7 @@ Open Nexus OS is released under **Apache 2.0** – open for individuals, startup
 
 ## Website  
 
-[https://open-nexus.netlify.app/](https://open-nexus.netlify.app/)  
+[https://open-nexus-os.io/](https://open-nexus-os.io/)  
 
 ---
 
